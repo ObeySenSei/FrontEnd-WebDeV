@@ -9,14 +9,14 @@
             <h1> Registration Form </h1>
             <div>
                 <label for="firstname"> </label>
-                <input type ="text" id ="firstname" placeholder="First Name" required>
+                <input type ="text" id ="firstname" placeholder="First Name" name = "First" required>
 
                 <label for="lastname"></label>
-                <input type = "text" id="lastname" placeholder="Last Name" required>
+                <input type = "text" id="lastname" placeholder="Last Name" name = "Second" required>
             </div>
             <br>
             <div>
-                Choose your Gender
+                <label for="gender"> Choose your Gender </label>
                 <select name="gender" id ="gender">
                     <option value ="male"> Male </option>
                     <option value ="female"> Female </option>
@@ -26,9 +26,76 @@
             <div>
                 Do you agree to our terms of Service ?
                 <input type = "checkbox" name = "agree" id = "agree"  required/>
-            </div>
+                <label for ="agree"> Yes I Agree </label>
+            </div> <br>
             <button type = "submit"> Register </button>
         </form>
+        <br>
 
+        <!--- Table --->
+        <div>
+            <table border = "1">
+                <caption> Student Information </caption> <br>
+                    <tr>
+                        <th rowspan="6"> Info </th>
+                        <th rowspan="2"> Name </th>
+                        <th colspan="2"> Address </th>
+                    </tr>
+                    <tr>
+                        <th> City </th>
+                        <th> House </th>
+                    </tr>
+
+                    <tr>
+                        <td> A </td> <td> Delhi </td> <td> 1 </td>
+                    </tr>
+                    <tr>
+                        <td> B </td> <td> Mumbai </td> <td> 2 </td>
+                    </tr>
+                    <tr>
+                        <td> C </td> <td> Kolkata </td> <td> 3 </td>
+                    </tr>
+                    <tr>
+                        <td> D </td> <td> Pune </td> <td> 4 </td>
+                    </tr>
+            </table>
+        </div> <br> <br>
+
+        <!-- Form Recreation -->
+
+        <form action = "/action">
+            <label for="name" > Name: </label>
+            <input type = "text" id ="name" placeholder="Enter Name" required name = "name">
+
+            <br> <br>
+
+            <label> Sex: </label>
+            <input type = "radio" name = "gender"  id = "male" value = "Male" required >
+            <label for = "male"> Male </label>
+
+            <input type = "radio" name = "gender" id = "female" value = "Female" required >
+            <label for ="female"> Female </label>
+
+            <br> <br>
+
+            <label> Country </label>
+            <select name = "country" id = "country" required>
+                <option value = "select"> Select an Option </option>
+                <option value = "United States"> United States </option>
+                <option value = "Australia"> Australia </option>
+            </select>
+
+            <br> <br>
+
+            <label for ="feedback"> Message: </label> <br>
+            <textarea id ="feedback" name = "feedback" rows = "4" cols = "40" placeholder = "Give us your Feedback"> </textarea>
+
+            <br> <br>
+            <input type ="checkbox" name = "subscribe" id ="subscribe" value = "subscribe">
+            <label for="subscribe"> Subscribe ? </label>
+            <br> <br>
+            <button> Submit </button>
+
+        </form>
     </body>
 </html>

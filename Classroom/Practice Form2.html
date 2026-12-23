@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Title</title>
+    </head>
+    <body>
+        <form>
+            <h1> Feedback Form </h1>
+
+            <label for = "name"> Name: </label>
+            <input type = "text" id = "name" name = "name" placeholder = "Enter your name" required >
+            <br> <br>
+            <label for ="email" > Email: </label>
+            <input type = "text" id = "email" name = "email" placeholder = "Enter your email" required> <br> <br>
+
+            <label for = "feedback"> Message: </label> <br>
+            <textarea id = "feedback" name = "feedback" placeholder = "Enter your feedback" > </textarea> <br> <br>
+
+            <label for = "rating"> Rate us out of 5: </label> <br>
+
+            <input type ="radio" name = "rating" id = "one" value = "1" required >
+            <label for = "one" > 1 </label> <br>
+            <input type ="radio" name = "rating" id = "two" value = "2"  >
+            <label for = "two" > 2 </label> <br>
+            <input type ="radio" name = "rating" id = "three" value = "3"  >
+            <label for = "three" > 3</label> <br>
+            <input type ="radio" name = "rating" id = "four" value = "4"  >
+            <label for = "four" > 4 </label> <br>
+            <input type ="radio" name = "rating" id = "five" value = "5"  >
+            <label for = "five" > 5 </label> <br>
+
+            <!-- One small improvement: we only need to write required on the first radio button because all five buttons
+                 belong to the same group (name = "rating") -->
+
+            <br> <br>
+            <button> Send your Message! </button>
+            <!-- Important concepts
+                 1. Same name: All radio buttons have name="rating", so only one rating can be selected.
+                 2. Different IDs: Each radio button has a unique ID (one, two, etc.).
+                 3. Different values: Each button submits a different value (1–5).
+                 4. Required: Ensures that the user must select a rating before submitting the form.
+                 5. Label: Clicking the rating number also selects its corresponding radio button.    -->
+        </form>
+    </body>
+</html>
