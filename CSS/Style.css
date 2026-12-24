@@ -29,3 +29,6 @@ h1:first-letter{
 input[type="checkbox"]:checked + label{
     color: darkgreen;
 }
+#yes:checked+label{
+    color: brown;
+}
