@@ -1,21 +1,31 @@
-.Post a{
-    color: purple;
-    background-color: orange;
-}
-nav ul li a {
-    color: dodgerblue;
-}
-p + h3{
-    text-decoration: underline red;
-}
-.b + button {
-    background-color: #9595eb;
-}
-
-div > input {
-    background-color: orange;
-}
-input [type="text"]{
+#mainTopic{
     color: blue;
 }
-input [type="password"]{}
+*{
+    text-align:center;
+}
+h1,h3,h5{
+    font-family: Georgia, serif;
+}
+div button{
+    background-color: purple;
+    color: azure;
+}
+.content{
+    background-color: cornflowerblue;
+    color: white;
+}
+
+button:hover{
+    background-color: yellow;
+    color: blue;
+}
+p:nth-of-type(odd){
+    color: yellow;
+}
+h1:first-letter{
+    color: red;
+}
+input[type="checkbox"]:checked + label{
+    color: darkgreen;
+}
