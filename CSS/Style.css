@@ -1,15 +1,21 @@
-*{
+.Post a{
+    color: purple;
+    background-color: orange;
+}
+nav ul li a {
+    color: dodgerblue;
+}
+p + h3{
+    text-decoration: underline red;
+}
+.b + button {
+    background-color: #9595eb;
 }
 
-h1,h3{
-    color:#b92b27
+div > input {
+    background-color: orange;
 }
-#login{
-    color:orange;
+input [type="text"]{
+    color: blue;
 }
-#signup{
-    color: #b92b27;
-}
-.a{
-    color: red;
-}
+input [type="password"]{}
