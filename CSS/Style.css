@@ -1,26 +1,15 @@
+*{
+}
 
-h1{
-    text-align: center;
-    text-decoration: teal double underline;
-    font-family: "League Spartan", serif;
-    color: #ffa511;
-    font-size: 55px;
-    font-weight: 900;
-    letter-spacing: 2px;
-    line-height: 1.5;
-    text-transform: uppercase;
+h1,h3{
+    color:#b92b27
 }
-p{
-    line-height: 2;
-    color : #000; background-color: rgb(255,255,255);
-    letter-spacing: 1px;
-    word-spacing: 3px;
-    font-family: Amiri, serif;
-
+#login{
+    color:orange;
 }
-button{
-    color: #fff; background-color: #000000;
+#signup{
+    color: #b92b27;
 }
-a{
-    text-decoration: none;
+.a{
+    color: red;
 }
