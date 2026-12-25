@@ -3,7 +3,7 @@ h1 {
 }
 
 #container {
-    height: 300px;
+    height: 500px;
     width: 80%;
     background-color: azure;
     margin: 10px auto;
@@ -11,11 +11,15 @@ h1 {
     text-align: center;
     display: flex;
     flex-direction: row;
-    justify-content: space-evenly;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    align-items: center;
+    align-content: space-around;
+    align-self: baseline;
 }
 #container div{
-    height: 40px;
-    width: 110px;
+    height:150px;
+    width: 300px;
     color: black;
     text-align: center;
     font-size: 1.5em;
