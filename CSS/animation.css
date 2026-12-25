@@ -3,22 +3,17 @@
     width:300px ;
     background-color: pink;
 
-    animation-name: colorAnime;
-    animation-duration: 2s;
-    animation-timing-function: ease-in;
-    animation-delay: 0s;
-    animation-iteration-count: 2;
-    animation-direction: alternate-reverse;
+    /*animation-name: colorAnime;*/
+    /*animation-duration: 2s;*/
+    /*animation-timing-function: ease-in;*/
+    /*animation-delay: 0s;*/
+    /*animation-iteration-count: 2;*/
+    /*animation-direction: alternate-reverse;*/
+
+    animation: colorAnime2 6s ease-in-out  0s 1 running;
 
 }
-@keyframes fontAnimation {
-    from{
-        font-size: 20px ;
-    }
-    to {
-        font-size: 40px;
-    }
-}
+
 @keyframes colorAnime {
     from{
         background-color: red;
@@ -26,5 +21,40 @@
     to{
         background-color: yellow;
     }
+}
+@keyframes colorAnime2 {
+    0% {
+        background-color: red;
+    }
+    50%{
+        background-color: yellow;
+    }
+    100%{
+        background-color: blue;
+    }
+}
+
+h2{
+    background-color: orange;
+    border: 2px solid white;
+}
+@media (width: 700px){
+    h2{
+        background-color: pink;
+        color: white;
+    }
+}
+@media (min-width: 200px) and (max-width: 800px){
+    h2{
+        background-color: pink;
+        color: white;
+    }
+}
+@media (orientation:landscape){
+    h2{
+        background-color: aqua;
+        color: brown;
+    }
 
 }
+
