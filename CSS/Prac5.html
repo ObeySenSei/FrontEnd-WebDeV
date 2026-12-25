@@ -11,5 +11,46 @@
         <div class = "class"> Box3 </div>
         <div class = "class"> Box4 </div>
 
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>ReactJS</li>
+            <li>NodeJS</li>
+            <li>SQL</li>
+            <li>MongoDB</li>
+            <li>Java</li>
+            <li>C++</li>
+            <li>Python</li>
+            <li>C</li>
+        </ul>
+
     </body>
 </html>
+
+
+<!--
+1. Understanding display: inline
+
+ By default, <li> elements have display: list-item, meaning they appear vertically with bullet points.
+ When we change their display to inline, all list items appear horizontally in a single line.
+
+
+2. Why do the bullet points disappear?
+- By default, <li> elements use display: list-item.
+- The list-item display value generates a marker.
+- When we change it to display: inline, the list items
+no longer generate their usual list markers.
+
+Therefore, the bullet points disappear.
+
+
+
+3. Can we bring back the bullet points?
+
+ Yes! We can manually add markers using CSS:
+      li::before {
+          content: "• ";
+      }
+
+Now the technologies will appear in a single line with bullet points. -->
