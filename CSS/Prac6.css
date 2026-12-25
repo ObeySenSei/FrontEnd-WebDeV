@@ -1,0 +1,45 @@
+#box1{
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    transition: width 1s ease-in 100ms; /* transition: property duration timing-function delay; */
+}
+#box1:hover{
+    width: 600px;
+
+}
+#box2{
+    width: 100px;
+    height: 100px;
+    background: red;
+    transition: 1s ease-in-out 100ms;
+}
+#box2:hover {
+    transform: translate(200px, 200px) rotate(90deg);
+}
+#box3{
+    width: 100px;
+    height: 100px;
+    background-color: lightblue;
+    transform: skewX(30deg);
+}
+#box4 {
+    width: 100px;
+    height: 100px;
+    background: lightgreen;
+    transition: 800ms ease-in-out 10ms;
+
+}
+#box4:hover {
+    box-shadow: 4px 4px 10px purple;         /* box-shadow: horizontal-offset vertical-offset blur-radius color */
+}
+
+#myPic {
+    width: 100px;
+    height: 100px;
+    background: pink;
+    background-image: url(wman.jpg);       /* Sets the image as the div's background */
+    background-size: cover ;               /* makes the image cover the entire Div */
+    background-position: center;           /* Centers the image */
+    opacity: 50%;
+}
