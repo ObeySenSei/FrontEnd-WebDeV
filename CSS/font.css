@@ -1,0 +1,9 @@
+body {
+    font-family: 'Roboto', sans-serif;
+}
+#material-symbols-outlined{
+    background-color: rebeccapurple;
+}
+#fa-solid fa-house{
+    scale: 1.5%;
+}
