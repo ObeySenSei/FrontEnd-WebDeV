@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Spotify - Web Player: Music for Everyone</title>
+
+        <link rel="stylesheet"
+              href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+              integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+              crossorigin="anonymous"
+              referrerpolicy="no-referrer">
+
+        <link rel="stylesheet" href="spotify.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+              rel="stylesheet">
+
+        <link rel="icon" href="logo.png">
+    </head>
+
+    <body>
+
+        <div class="main">
+
+            <!-- SIDEBAR -->
+            <div class="sidebar">
+
+                <div class="nav">
+
+                    <div class="nav-option">
+                        <i class="fa-solid fa-house"></i>
+                        <a href="#">Home</a>
+                    </div>
+
+                    <div class="nav-option">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <a href="#">Search</a>
+                    </div>
+
+                </div>
+
+                <!-- YOUR LIBRARY -->
+                <div class="library">
+
+                    <div class="options">
+
+                        <div class="lib-option nav-option">
+                            <img src="library_icon.png" alt="Library">
+                            <a href="#">Your Library</a>
+                        </div>
+
+                        <div class="icons">
+                            <i class="fa-solid fa-plus"></i>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </div>
+
+                    </div>
+
+                    <div class="lib-boxes">
+
+                        <div class="box">
+                            <p class="boxp1">Create your first Playlist</p>
+                            <p class="boxp2">It's easy, we'll help you</p>
+                            <button class="badge">Create Playlist</button>
+                        </div>
+
+                        <div class="box">
+                            <p class="boxp1">Let's find some Podcasts to Follow</p>
+                            <p class="boxp2">We'll keep you updated on New Episodes</p>
+                            <button class="badge">Browse Podcasts</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- MAIN CONTENT -->
+            <div class="main-content">
+
+                <!-- STICKY NAVIGATION -->
+                <div class="stickynav">
+
+                    <div class="sticky-nav-icons">
+                        <img src="backward_icon.png" alt="Back">
+                        <img src="forward_icon.png" alt="Forward" class="hide">
+                    </div>
+
+                    <div class="sticky-nav-options">
+                        <button class="badge nav-item hide"> Explore Premium </button>
+
+                        <button class="badge nav-item">
+                            <i class="fa-solid fa-download"></i>Install App </button>
+                        <i class="fa-solid fa-user nav-item"></i>
+                    </div>
+
+                </div>
+
+
+                <!-- RECENTLY PLAYED -->
+                <h2>Recently Played</h2>
+
+                <div class="card-container">
+
+                    <div class="card">
+                        <img src="card1img.jpeg" alt="Top 50 Global" class="card-img">
+                        <p class="card-title">Top 50 Global</p>
+                        <p class="card-info">
+                            Your daily update of the most played tracks
+                        </p>
+                    </div>
+                </div>
+
+
+                <!-- TRENDING NOW -->
+                <h2 class="section-title">Trending Now Near You</h2>
+
+                <div class="card-container">
+
+                    <div class="card">
+                        <img src="card1img.jpeg" alt="Top 50 Global" class="card-img">
+                        <p class="card-title">Top 50 Global</p>
+                        <p class="card-info">
+                            Your daily update of the most played tracks
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <img src="card2img.jpeg" alt="Playlist" class="card-img">
+                        <p class="card-title">Card 2</p>
+                        <p class="card-info">
+                            Your daily update of the most played tracks
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <img src="card3img.jpeg" alt="Playlist" class="card-img">
+                        <p class="card-title">Card 3</p>
+                        <p class="card-info">
+                            Your daily update of the most played tracks
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <img src="card4img.jpeg" alt="Playlist" class="card-img">
+                        <p class="card-title">Card 4</p>
+                        <p class="card-info">Your daily update of the most played tracks </p></div>
+                </div>
+                <h2 class ="section-title2">Featured Charts </h2>
+                <div class="card-container">
+                    <div class="card">
+                        <img src="card5img.jpeg" alt="Top 50 Global" class="card-img">
+                        <p class="card-title">Top Songs Global</p>
+                        <p class="card-info">Weekly music charts</p>
+                    </div>
+                    <div class="card">
+                        <img src="card6img.jpeg" alt="Top 50 Global" class="card-img">
+                        <p class="card-title">Top Songs - India</p>
+                        <p class="card-info">Weekly music charts</p>
+                    </div>
+                    <div class="card">
+                        <img src="card1img.jpeg" alt="Top 50 Global" class="card-img">
+                        <p class="card-title">Top 50 Global</p>
+                        <p class="card-info">Your daily update of the most played tracks</p>
+                    </div>
+                </div>
+                <div class="footer">
+                    <div class="line"></div>
+                </div>
+            </div>
+
+        </div>
+
+
+
+
+        <!-- MUSIC PLAYER -->
+        <div class="music-player">
+            Music Player
+        </div>
+
+    </body>
+</html>

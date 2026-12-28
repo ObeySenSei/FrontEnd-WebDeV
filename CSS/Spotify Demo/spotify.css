@@ -1,0 +1,223 @@
+*{
+ font-family: "Montserrat", sans-serif;
+    font-weight: bold;
+    margin: 0;
+    color: white;
+    overflow: hidden;
+}
+body{
+    background-color: black;    /* This prevents every individual element from receiving a black background unnecessarily.*/
+}
+
+.main{
+    display: flex;
+    height: 100vh;
+    padding: 0.5rem;
+}
+
+.sidebar{
+    background-color: rgb(18,18,18);
+    width: 340px;
+    border-radius: 1rem;
+    margin-right: 0.5rem;
+
+}
+
+.main-content{
+    background-color: rgb(32, 32, 32);
+    flex: 1;
+    border-radius: 1rem;
+    overflow: auto;
+    padding: 0 1.5rem;
+}
+
+.music-player{
+    background-color: #e8a158;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 72px;
+}
+
+.nav-option a{
+    text-decoration: none;
+}
+.nav {
+    background-color: #121212;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100px;
+    padding: 0.5rem 0.75rem;
+}
+.nav-option{
+    line-height: 2.5rem;
+    opacity: 0.7;
+    padding: 0.5rem 0.75rem;
+}
+.nav-option:hover{
+    opacity: 1;
+}
+.nav-option i{
+    font-size:  1.25rem;
+}
+.nav-option a{
+    font-size:  1rem;
+    margin-left: 1rem;
+}
+.library{
+    border-radius: 1rem;
+}
+.options{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+    margin-top: .7rem;
+    padding: 0.5rem 0.75rem;
+}
+.lib-option img{
+    height: 1.5rem;
+    width: 1.25rem;
+}
+.icons{
+    font-size: 1.1rem;
+    display: flex;
+}
+.icons i {
+    opacity: 0.7;
+    margin-right: 1rem;
+}
+.icons i:hover {
+    opacity: 1;
+}
+.box {
+    min-height: 6rem;
+    background-color: #232323;
+    border-radius: 1rem;
+    margin: 0.9rem 0;
+    padding: 0.75rem 1rem;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.boxp1 {
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.boxp2 {
+    font-size: 0.7rem;
+    font-weight: 500;
+    opacity: 0.9;
+}
+
+.badge {
+    background-color: white;
+    border: none;
+    border-radius: 100px;
+    color: black;
+    padding: 0.4rem 1rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    width: fit-content;
+    margin-top: 0.5rem;
+}
+.fa-download{
+    color: black;
+    position: relative;
+    top: 2px;
+
+}
+.stickynav{
+    position: sticky;
+    top: 0;
+    background-color: #222222;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0 1rem 0;
+    z-index: 10;
+}
+.sticky-nav-icons img{
+    margin-left: 1rem;
+}
+
+.sticky-nav-options{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.nav-item{
+ margin-right: 1.1rem;
+}
+
+@media (max-width: 1000px){
+    .hide {
+        display: none;
+    }
+}
+.card-container {
+    display: flex;
+    gap: 2rem;
+    padding-left: 1.5rem;
+    flex-wrap:wrap;
+}
+.card {
+    background-color: #171616;
+    width: 150px;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    flex-shrink: 0;
+}
+
+.card-img {
+    width: 100%;
+    display: block;
+    border-radius: 0.5rem;
+}
+
+.card-title {
+    font-weight: 600;
+    margin-top: 0.75rem;
+}
+
+.card-info {
+    font-size: 0.7rem;
+    opacity: 0.7;
+    font-weight: 500;
+    margin-top: 0.5rem;
+}
+
+h2 {
+    margin-bottom: 1rem;
+}
+.section-title {
+    margin-top: 2rem;
+}
+.section-title2{
+    margin-top: 2rem;
+}
+.footer{
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.line{
+    width: 90%;
+    height: 50%;
+    border-top: 1px solid white;
+    opacity: 0.5;
+
+
+}
+
+/* flex: 1 tells an element to occupy the remaining available space inside its flex container. */
+/* 1 rem = 16px   2 rem = 32px
+/* overflow: auto;   means content will become scrollable only when Necessary.
+*/
