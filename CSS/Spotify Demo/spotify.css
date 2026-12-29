@@ -214,7 +214,7 @@ h2 {
     bottom: 0;
     left: 0;
     width: 100%;
-    height: 72px;
+    height: 76px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -224,7 +224,53 @@ h2 {
 }
 .album {
      width: 25%;
+     display: flex;
+     align-items: center;
+     gap: .75rem;
  }
+.album-cover {
+    width: 56px;
+    height: 56px;
+    object-fit: cover;
+    border-radius: 4px;
+
+}
+.song-name {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 6px;
+
+}
+.artist-name {
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: #b3b3b3;
+}
+.controls {
+    width: 25%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: .75rem
+}
+.controls i{
+    font-size: 1rem;
+    color: #b3b3b3;
+    cursor: pointer;
+}
+.controls i:hover {
+    color: #ffffff;
+}
+.volume-bar {
+    width: 9rem;
+    height: 16px;
+    accent-color: #1ed760;
+    cursor: pointer;
+    margin: 0;
+    zoom: 0.7;
+}
+
 
 .player {
     width: 50%;
@@ -233,34 +279,29 @@ h2 {
     flex-direction: column;
     align-items: center;
 }
-
-.controls {
-    width: 25%;
-}
-
 .player-controls {
     display: flex;
-    justify-content: center;
     align-items: center;
-    gap: 1.5rem;
-    margin-bottom: 0.5rem;
+    justify-content: center;
+    gap: 1.25rem;
+    margin-bottom: .4rem;
+    padding: 2px 0;
 }
-
 .player-control-icon {
-    height: 1rem;
+    height: 16px;
     width: auto;
     opacity: 0.7;
-    margin: 0;
+    cursor: pointer;
+    transition: opacity 0.15s ease, transform 0.15s ease;
 }
-
 .player-control-icon:hover {
     opacity: 1;
+    transform: scale(1.08);
 }
-
 .play-icon {
-    height: 1.7rem;
+    height: 2rem;
+    opacity: 1;
 }
-
 .playback-bar {
     width: 100%;
     max-width: 600px;
@@ -268,76 +309,31 @@ h2 {
     align-items: center;
     gap: 0.5rem;
 }
-
 .progress-bar {
     flex: 1;
     min-width: 0;
-    appearance: auto;
-    -webkit-appearance: auto;
-    accent-color: #b3b3b3;
-    color-scheme: dark;
-    height: 12px;
+    height: 1rem;
     margin: 0;
-    padding: 0;
-    background: transparent;
+    accent-color: #b3b3b3;
     cursor: pointer;
+    color-scheme: dark;
+    zoom: 0.8;
 }
-
-.progress-bar:hover,
-.progress-bar:active,
-.progress-bar:focus-visible {
+.progress-bar:hover {
     accent-color: #1ed760;
 }
-
-.progress-bar::-webkit-slider-thumb {
-    appearance: none;
-    -webkit-appearance: none;
-    width: 12px;
-    height: 12px;
-    border: 0;
-    border-radius: 50%;
-    background: #fff;
-    opacity: 0;
-    cursor: pointer;
-    transition: opacity 0.15s ease;
-}
-
-.progress-bar:hover::-webkit-slider-thumb,
-.progress-bar:active::-webkit-slider-thumb,
-.progress-bar:focus-visible::-webkit-slider-thumb {
-    opacity: 1;
-}
-
-.progress-bar::-moz-range-thumb {
-    width: 12px;
-    height: 12px;
-    border: 0;
-    border-radius: 50%;
-    background: #fff;
-    opacity: 0;
-    cursor: pointer;
-    transition: opacity 0.15s ease;
-}
-
-.progress-bar:hover::-moz-range-thumb,
-.progress-bar:active::-moz-range-thumb,
-.progress-bar:focus-visible::-moz-range-thumb {
-    opacity: 1;
-}
-
-.progress-bar:focus-visible {
-    outline: 1px solid #b3b3b3;
-    outline-offset: 3px;
-    border-radius: 10px;
-}
-
 .current-time, .total-time {
     font-size: 0.75rem;
     font-weight: 400;
-    font-variant-numeric: tabular-nums;
     color: #b3b3b3;
     white-space: nowrap;
 }
+.player, .player-controls, .music-player {
+    overflow: visible;
+}
+
+
+
 
 /* flex: 1 tells an element to occupy the remaining available space inside its flex container. */
 /* 1 rem = 16px   2 rem = 32px

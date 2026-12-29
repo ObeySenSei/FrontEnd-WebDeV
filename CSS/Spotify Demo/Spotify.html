@@ -180,7 +180,14 @@
         <div class="music-player">
 
             <div class="album">
+                <img src="card1img.jpeg" class = "album-cover" alt="Album Cover">
+
+                <div class="album-info">
+                    <p class="song-name"> Payphone </p>
+                    <p class="artist-name"> Maroon 5 </p>
+                </div>
             </div>
+
 
             <div class="player">
                 <div class="player-controls">
@@ -193,13 +200,19 @@
 
                 <div class="playback-bar">
                     <span class="current-time">1:15</span>
-                    <input type="range" min="0" max="100"
-                           class="progress-bar" step="1" aria-label="Playback progress">
+                    <input type="range" min="0" max="100"  value="30"
+                           class="progress-bar"  aria-label="Playback progress">
                     <span class="total-time">3:33</span>
                 </div>
             </div>
 
+
             <div class="controls">
+                <i class="fa-solid fa-microphone"></i>
+                <i class="fa-solid fa-list"></i>
+                <i class="fa-solid fa-display"></i>
+                <i class="fa-solid fa-volume-high"></i>
+                <input type="range" min="0" max="100" value="70" class="volume-bar" aria-label="Volume">
             </div>
         </div>
 
