@@ -31,13 +31,6 @@ body{
     padding: 0 1.5rem;
 }
 
-.music-player{
-    background-color: #e8a158;
-    position: fixed;
-    bottom: 0;
-    width: 100%;
-    height: 72px;
-}
 
 .nav-option a{
     text-decoration: none;
@@ -213,8 +206,137 @@ h2 {
     height: 50%;
     border-top: 1px solid white;
     opacity: 0.5;
+}
 
+.music-player{
+    background-color: #000000;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 72px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 20;
+    box-sizing: border-box;
+    padding: 0 1rem;
+}
+.album {
+     width: 25%;
+ }
 
+.player {
+    width: 50%;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.controls {
+    width: 25%;
+}
+
+.player-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.player-control-icon {
+    height: 1rem;
+    width: auto;
+    opacity: 0.7;
+    margin: 0;
+}
+
+.player-control-icon:hover {
+    opacity: 1;
+}
+
+.play-icon {
+    height: 1.7rem;
+}
+
+.playback-bar {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.progress-bar {
+    flex: 1;
+    min-width: 0;
+    appearance: auto;
+    -webkit-appearance: auto;
+    accent-color: #b3b3b3;
+    color-scheme: dark;
+    height: 12px;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+.progress-bar:hover,
+.progress-bar:active,
+.progress-bar:focus-visible {
+    accent-color: #1ed760;
+}
+
+.progress-bar::-webkit-slider-thumb {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 12px;
+    height: 12px;
+    border: 0;
+    border-radius: 50%;
+    background: #fff;
+    opacity: 0;
+    cursor: pointer;
+    transition: opacity 0.15s ease;
+}
+
+.progress-bar:hover::-webkit-slider-thumb,
+.progress-bar:active::-webkit-slider-thumb,
+.progress-bar:focus-visible::-webkit-slider-thumb {
+    opacity: 1;
+}
+
+.progress-bar::-moz-range-thumb {
+    width: 12px;
+    height: 12px;
+    border: 0;
+    border-radius: 50%;
+    background: #fff;
+    opacity: 0;
+    cursor: pointer;
+    transition: opacity 0.15s ease;
+}
+
+.progress-bar:hover::-moz-range-thumb,
+.progress-bar:active::-moz-range-thumb,
+.progress-bar:focus-visible::-moz-range-thumb {
+    opacity: 1;
+}
+
+.progress-bar:focus-visible {
+    outline: 1px solid #b3b3b3;
+    outline-offset: 3px;
+    border-radius: 10px;
+}
+
+.current-time, .total-time {
+    font-size: 0.75rem;
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+    color: #b3b3b3;
+    white-space: nowrap;
 }
 
 /* flex: 1 tells an element to occupy the remaining available space inside its flex container. */
