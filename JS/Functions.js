@@ -66,3 +66,52 @@ arr1.forEach((value, index) => {
     console.log(value,index);
 })
 
+let nums = [1,2,3,4,5];
+
+nums.forEach(num => {
+    console.log(num*num);
+});
+
+
+// Map Method - Only difference is that it returns a new Array unlike for-each loop.
+
+let nums1 = [72,64,56];
+nums1.map((val) => {
+    console.log(val);
+})
+
+let newArr = nums1.map((val) => {
+    return val;
+})
+console.log(newArr);
+
+
+// Filter Method - New array to filter out certain values
+
+let arr2 = [1,2,3,4,5];
+
+let newArr2 = arr2.filter((val) => {
+    return val % 2 === 0;
+});
+console.log(newArr2);
+
+
+// Reduce Array
+
+let arr3 = [1,2,3,4,5];
+
+const output = arr3.reduce((res,currentValue) => {
+    return res + currentValue;
+})
+console.log(output);
+
+
+let arr4 = [1,2,3,4,5];
+const result1 = arr4.reduce((prev,currentValue1) => {
+    if (prev > currentValue1) {
+        return prev;
+    } else {                          /** return  prev > current ? prev : current **/
+        return currentValue1;
+    }
+});
+console.log(`Largest element in the Array: ${result1}`);
