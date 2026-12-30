@@ -25,3 +25,20 @@ let average = sum / marks1.length;
 console.log("The average of all the marks: " + average);
 
 
+let item = [240,645,300,900,50];
+
+for (let i = 0; i < item.length; i++) {
+    let offer = item[i] / 10;
+    item[i] = item[i] - offer;
+}
+console.log(item);
+
+
+let foodItems = ["a", "b", "c"];
+foodItems.push("d");
+foodItems.push("e");
+console.log(foodItems);
+foodItems.pop();
+console.log(foodItems);
+
+console.log(foodItems.toString());
