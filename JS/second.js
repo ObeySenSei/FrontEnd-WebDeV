@@ -12,8 +12,11 @@ console.log("Value of a**b (a Exponentiation b) ", a ** b);   // 15 ^ 5
 
 let age = 24;
 if (age > 18) {
-    console.log("You can Vote");
+    console.log("You can Vote")
 }
+
+let result = age >=18 ? "You can Vote" : "You cannot Vote";
+console.log(result)
 
 
 let mode = "dark";
