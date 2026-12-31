@@ -1,0 +1,12 @@
+h1{
+    color: orange;
+    display: flex;
+}
+h1:hover{
+    color: red;
+    transition: 300ms ease-in-out 300ms;
+    cursor: pointer;
+}
+.para{
+    font-style: italic;
+}
