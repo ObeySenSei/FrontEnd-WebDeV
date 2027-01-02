@@ -4,6 +4,9 @@ let compScore = 0;
 const choice = document.querySelectorAll(".choice");
 const msg = document.querySelector("#msg");
 
+const userScorePara = document.querySelector("#user-score");
+const compScorePara = document.querySelector("#computer-score");
+
 const getComputerChoice = () => {
     const options = ["rock", "paper", "scissor"];
     const random = Math.floor(Math.random() * 3);
@@ -11,19 +14,21 @@ const getComputerChoice = () => {
 }
 
 const drawGame = () => {
-    console.log("Game was drawn");
-    msg.style.innerText = "#081b31";
+    msg.innerText = "Game was Drawn!";
+    msg.style.backgroundColor = "#081b31";
 };
 
-const showWinner = (userWin) => {
+const showWinner = (userWin, userChoice, compChoice) => {
     if (userWin) {
-        console.log("You Won !");
-        msg.innerText = "You Won !";
-        msg.style.backGroundColor = "green";
+        userScore++;
+        userScorePara.innerHTML = userScore;
+        msg.innerText = `You Won ! ${userChoice} beat ${compChoice}`;
+        msg.style.backgroundColor = "green";
     } else {
-        console.log("You ");
-        msg.innerText = "You Lost!";
-        msg.style.backGroundColor = "red";
+        compScore++;
+        compScorePara.innerHTML = compScore;
+        msg.innerText = `You Lost! ${compChoice} beat ${userChoice}`;
+        msg.style.backgroundColor = "red";
     }
 }
 
@@ -39,7 +44,7 @@ const playGame = (userChoice) => {
         if (userChoice === "rock") {
             userWin = compChoice === "paper" ? false : true;
         } else if (userChoice === "paper") {
-            userWin = compChoice === "scissors" ? false : true;
+            userWin = compChoice === "scissor" ? false : true;
         } else {
             userWin = compChoice === "rock" ? false : true;
         }
